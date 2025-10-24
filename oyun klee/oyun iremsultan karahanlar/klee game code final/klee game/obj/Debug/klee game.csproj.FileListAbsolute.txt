@@ -1,0 +1,62 @@
+C:\Users\irems\source\repos\klee game\klee game\bin\Debug\klee game.exe.config
+C:\Users\irems\source\repos\klee game\klee game\bin\Debug\klee game.exe
+C:\Users\irems\source\repos\klee game\klee game\bin\Debug\klee game.pdb
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee game.csproj.AssemblyReference.cache
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee game.csproj.SuggestedBindingRedirects.cache
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee_game.Form1.resources
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee_game.Properties.Resources.resources
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee game.csproj.GenerateResource.cache
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee game.csproj.CoreCompileInputs.cache
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee game.exe
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee game.pdb
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee_game.Form2.resources
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee_game.Form3.resources
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\kleegame.Form4.resources
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee_game.Form5.resources
+C:\Users\irems\source\repos\klee game\klee game\obj\Debug\klee_game.StartMenu.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee game.csproj.AssemblyReference.cache
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee game.csproj.SuggestedBindingRedirects.cache
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee game.exe
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee game.pdb
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\bin\Debug\klee game.exe.config
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\bin\Debug\klee game.exe
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\bin\Debug\klee game.pdb
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee_game.Form3.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\kleegame.Form4.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee_game.Form5.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee_game.Form6.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee_game.Form7.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee_game.Properties.Resources.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee_game.StartMenu.resources
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee game.csproj.GenerateResource.cache
+C:\Users\irems\OneDrive\Masaüstü\oyun iremsultan karahanlar 360121004\klee game code\klee game\obj\Debug\klee game.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\bin\Debug\klee game.exe.config
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\bin\Debug\klee game.exe
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\bin\Debug\klee game.pdb
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.csproj.AssemblyReference.cache
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form3.resources
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\kleegame.Form4.resources
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form5.resources
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form6.resources
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form7.resources
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Properties.Resources.resources
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.StartMenu.resources
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.csproj.GenerateResource.cache
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.exe
+C:\Users\lenovo\Desktop\360121004 iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.pdb
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\bin\Debug\klee game.exe.config
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\bin\Debug\klee game.exe
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\bin\Debug\klee game.pdb
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.csproj.AssemblyReference.cache
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form3.resources
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\kleegame.Form4.resources
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form5.resources
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form6.resources
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Form7.resources
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.Properties.Resources.resources
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee_game.StartMenu.resources
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.csproj.GenerateResource.cache
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.exe
+C:\Users\lenovo\Desktop\iremsultan karahanlar oyun klee\oyun iremsultan karahanlar 360121004\klee game code final\klee game\obj\Debug\klee game.pdb

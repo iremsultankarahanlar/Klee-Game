@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "klee game", "klee game\klee game.csproj", "{61A2CC7C-DA5C-4A79-908D-BD2CDF80E9AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61A2CC7C-DA5C-4A79-908D-BD2CDF80E9AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61A2CC7C-DA5C-4A79-908D-BD2CDF80E9AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61A2CC7C-DA5C-4A79-908D-BD2CDF80E9AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61A2CC7C-DA5C-4A79-908D-BD2CDF80E9AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7DED1CA4-5B9C-4CF9-B228-F0D5743F5D7A}
+	EndGlobalSection
+EndGlobal
